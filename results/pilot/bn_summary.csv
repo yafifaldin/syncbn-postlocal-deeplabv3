@@ -1,0 +1,11 @@
+backbone,output_stride,bn_layers,bn_modules,collectives_per_microbatch,params_M,grad_MB,payload_KB,collectives_per_grad_MB,head_bn,head_payload_KB,msg_min_B,msg_max_B,bn_on_1x1_map
+ResNet-18,8,27,27,54,15.9,63.6,105.6,0.849,7,28.7,512,4100,decoder.aspp.convs.4.2
+ResNet-18,16,27,27,54,15.9,63.6,105.6,0.849,7,28.7,512,4100,decoder.aspp.convs.4.2
+ResNet-50,8,60,60,120,39.64,158.6,453.9,0.757,7,28.7,512,16388,decoder.aspp.convs.4.2
+ResNet-50,16,60,60,120,39.64,158.6,453.9,0.757,7,28.7,512,16388,decoder.aspp.convs.4.2
+ResNet-101,8,111,111,222,58.63,234.5,871.9,0.947,7,28.7,512,16388,decoder.aspp.convs.4.2
+ResNet-101,16,111,111,222,58.63,234.5,871.9,0.947,7,28.7,512,16388,decoder.aspp.convs.4.2
+MobileNetV3-L,8,53,53,106,11.03,44.1,224.1,2.404,7,28.7,128,7684,decoder.aspp.convs.4.2
+MobileNetV3-L,16,53,53,106,11.03,44.1,224.1,2.404,7,28.7,128,7684,decoder.aspp.convs.4.2
+EfficientNet-B0,8,55,56,110,7.31,29.2,344.5,3.762,7,28.7,128,9220,decoder.aspp.convs.4.2
+EfficientNet-B0,16,55,56,110,7.31,29.2,344.5,3.762,7,28.7,128,9220,decoder.aspp.convs.4.2

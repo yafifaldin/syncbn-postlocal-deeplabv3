@@ -1,0 +1,97 @@
+{
+  "H1": {
+    "holds": true,
+    "per_backbone": {
+      "ResNet-18": "SyncBN higher",
+      "ResNet-50": "SyncBN higher",
+      "ResNet-101": "SyncBN higher",
+      "MobileNetV3-L": "SyncBN higher",
+      "EfficientNet-B0": "SyncBN higher"
+    }
+  },
+  "H2a": {
+    "ordering_holds": false,
+    "resolved": false
+  },
+  "H2b": {
+    "threshold_pct": 15.0,
+    "holds_fitted": false,
+    "holds_beta0": false,
+    "max_mape_fitted_pct": 319.81
+  },
+  "H3": {
+    "holds": false,
+    "holds_absolute_targets": false
+  },
+  "H1_paired_ci": {
+    "ResNet-18": [
+      0.0938,
+      0.1581
+    ],
+    "ResNet-50": [
+      0.1177,
+      0.1716
+    ],
+    "ResNet-101": [
+      0.1206,
+      0.1475
+    ],
+    "MobileNetV3-L": [
+      0.1176,
+      0.2026
+    ],
+    "EfficientNet-B0": [
+      0.1217,
+      0.2084
+    ]
+  },
+  "RQ3_sooner_on_grid": {
+    "relative 0.95 ResNet-18": "SyncBN",
+    "relative 0.9 ResNet-18": "SyncBN",
+    "relative 0.97 ResNet-18": "not reached by all seeds",
+    "relative 0.95 ResNet-50": "SyncBN",
+    "relative 0.9 ResNet-50": "SyncBN",
+    "relative 0.97 ResNet-50": "SyncBN",
+    "relative 0.95 ResNet-101": "SyncBN",
+    "relative 0.9 ResNet-101": "SyncBN",
+    "relative 0.97 ResNet-101": "SyncBN",
+    "relative 0.95 MobileNetV3-L": "SyncBN",
+    "relative 0.9 MobileNetV3-L": "SyncBN",
+    "relative 0.97 MobileNetV3-L": "SyncBN",
+    "relative 0.95 EfficientNet-B0": "SyncBN",
+    "relative 0.9 EfficientNet-B0": "SyncBN",
+    "relative 0.97 EfficientNet-B0": "SyncBN",
+    "absolute 0.4 ResNet-18": "SyncBN",
+    "absolute 0.35 ResNet-18": "SyncBN",
+    "absolute 0.3 ResNet-18": "not separable on the evaluation grid",
+    "absolute 0.4 ResNet-50": "not separable on the evaluation grid",
+    "absolute 0.35 ResNet-50": "not separable on the evaluation grid",
+    "absolute 0.3 ResNet-50": "not separable on the evaluation grid",
+    "absolute 0.4 ResNet-101": "not separable on the evaluation grid",
+    "absolute 0.35 ResNet-101": "not separable on the evaluation grid",
+    "absolute 0.3 ResNet-101": "not separable on the evaluation grid",
+    "absolute 0.4 MobileNetV3-L": "SyncBN",
+    "absolute 0.35 MobileNetV3-L": "SyncBN",
+    "absolute 0.3 MobileNetV3-L": "not separable on the evaluation grid",
+    "absolute 0.4 EfficientNet-B0": "SyncBN",
+    "absolute 0.35 EfficientNet-B0": "SyncBN",
+    "absolute 0.3 EfficientNet-B0": "SyncBN"
+  },
+  "RQ3_sooner": {
+    "ResNet-18": "unresolved (point estimate: depends on target)",
+    "ResNet-50": "SyncBN",
+    "ResNet-101": "unresolved (point estimate: SyncBN)",
+    "MobileNetV3-L": "SyncBN",
+    "EfficientNet-B0": "SyncBN"
+  },
+  "pareto_front": [
+    "ResNet-18 syncbn",
+    "ResNet-18 postlocal",
+    "ResNet-50 syncbn",
+    "ResNet-101 syncbn",
+    "MobileNetV3-L syncbn",
+    "MobileNetV3-L postlocal",
+    "EfficientNet-B0 syncbn"
+  ],
+  "tta_world_size": 4
+}

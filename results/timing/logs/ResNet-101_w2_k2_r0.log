@@ -1,0 +1,13 @@
+
+=== 2026-12-02 10:09:34 torchrun --standalone --nproc_per_node=2 timing_ddp.py --backbone ResNet-101 --k 2 --per_gpu_batch 4 --repeat 0 --warmup 20 --timed 50 --direct_every 5 --output_stride 8 --img 512 --out results/timing/ResNet-101_w2_k2_r0.json
+W1202 10:09:35.651000 6645 site-packages/torch/distributed/run.py:982] 
+W1202 10:09:35.651000 6645 site-packages/torch/distributed/run.py:982] *****************************************
+W1202 10:09:35.651000 6645 site-packages/torch/distributed/run.py:982] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1202 10:09:35.651000 6645 site-packages/torch/distributed/run.py:982] *****************************************
+/venv/main/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/venv/main/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+wrote results/timing/ResNet-101_w2_k2_r0.json
+/venv/main/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)

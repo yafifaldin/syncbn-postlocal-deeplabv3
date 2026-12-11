@@ -1,0 +1,32 @@
+
+=== 2026-12-03 22:33:20 torchrun --standalone --nproc_per_node=4 train_ddp.py --voc_root data/VOCdevkit/VOC2012 --backbone MobileNetV3-L --strategy postlocal --seed 2 --out_dir results/train/MobileNetV3-L_postlocal_s2 --updates 2000 --per_gpu_batch 4 --micro_batch 2 --ddp_fraction 0.1 --eval_every 250 --eval_subset 500 --output_stride 8 --crop 512 --workers 2 --weights imagenet
+W1203 22:33:22.091000 46872 site-packages/torch/distributed/run.py:982] 
+W1203 22:33:22.091000 46872 site-packages/torch/distributed/run.py:982] *****************************************
+W1203 22:33:22.091000 46872 site-packages/torch/distributed/run.py:982] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1203 22:33:22.091000 46872 site-packages/torch/distributed/run.py:982] *****************************************
+/venv/main/lib/python3.12/site-packages/segmentation_models_pytorch/encoders/__init__.py:86: UserWarning: For 'tu-' (timm universal) encoders, `encoder_weights` should be set to True to download pretrained weights or None for random initialization. The pretrained variant is defined in the encoder name i.e 'tu-<model_name>.<pretrained_tag>'. Got encoder_weights='imagenet'.
+  warnings.warn(
+/venv/main/lib/python3.12/site-packages/segmentation_models_pytorch/encoders/__init__.py:86: UserWarning: For 'tu-' (timm universal) encoders, `encoder_weights` should be set to True to download pretrained weights or None for random initialization. The pretrained variant is defined in the encoder name i.e 'tu-<model_name>.<pretrained_tag>'. Got encoder_weights='imagenet'.
+  warnings.warn(
+/venv/main/lib/python3.12/site-packages/segmentation_models_pytorch/encoders/__init__.py:86: UserWarning: For 'tu-' (timm universal) encoders, `encoder_weights` should be set to True to download pretrained weights or None for random initialization. The pretrained variant is defined in the encoder name i.e 'tu-<model_name>.<pretrained_tag>'. Got encoder_weights='imagenet'.
+  warnings.warn(
+/venv/main/lib/python3.12/site-packages/segmentation_models_pytorch/encoders/__init__.py:86: UserWarning: For 'tu-' (timm universal) encoders, `encoder_weights` should be set to True to download pretrained weights or None for random initialization. The pretrained variant is defined in the encoder name i.e 'tu-<model_name>.<pretrained_tag>'. Got encoder_weights='imagenet'.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Unexpected keys (classifier.bias, classifier.weight, conv_head.bias, conv_head.weight) found while loading pretrained weights. This may be expected if model is being adapted.
+Unexpected keys (classifier.bias, classifier.weight, conv_head.bias, conv_head.weight) found while loading pretrained weights. This may be expected if model is being adapted.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Unexpected keys (classifier.bias, classifier.weight, conv_head.bias, conv_head.weight) found while loading pretrained weights. This may be expected if model is being adapted.
+Unexpected keys (classifier.bias, classifier.weight, conv_head.bias, conv_head.weight) found while loading pretrained weights. This may be expected if model is being adapted.
+update 250: loss 0.8109, subset mIoU 0.2070, train time 141 s
+/venv/main/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+update 500: loss 0.8224, subset mIoU 0.3496, train time 283 s
+update 750: loss 0.5338, subset mIoU 0.4160, train time 426 s
+update 1000: loss 0.8581, subset mIoU 0.4275, train time 569 s
+update 1250: loss 0.5190, subset mIoU 0.4387, train time 711 s
+update 1500: loss 0.5559, subset mIoU 0.4559, train time 854 s
+update 1750: loss 0.5711, subset mIoU 0.4556, train time 997 s
+update 2000: loss 0.5457, subset mIoU 0.4665, train time 1139 s
+final mIoU 0.4678

@@ -1,0 +1,81 @@
+{
+  "args": {
+    "mode": "counts",
+    "out": "results/pilot/counts.json",
+    "backbone": "ResNet-50",
+    "config": "syncbn",
+    "backbones": [
+      "ResNet-18",
+      "ResNet-50",
+      "ResNet-101",
+      "MobileNetV3-L",
+      "EfficientNet-B0"
+    ],
+    "output_stride": 8,
+    "img": 512,
+    "k": 2,
+    "micro_batch": 2,
+    "repeats": 5,
+    "warmup": 20,
+    "timed": 50,
+    "direct_every": 5
+  },
+  "torch": "2.14.1+cu126",
+  "result": [
+    {
+      "backbone": "ResNet-18",
+      "config": "syncbn",
+      "k": 2,
+      "micro_batch": 2,
+      "all_gather_calls": 54,
+      "all_reduce_calls": 54,
+      "syncbn_bytes": 211160,
+      "grad_buckets_no_sync": 3,
+      "grad_buckets_eager": 6
+    },
+    {
+      "backbone": "ResNet-50",
+      "config": "syncbn",
+      "k": 2,
+      "micro_batch": 2,
+      "all_gather_calls": 120,
+      "all_reduce_calls": 120,
+      "syncbn_bytes": 907744,
+      "grad_buckets_no_sync": 6,
+      "grad_buckets_eager": 12
+    },
+    {
+      "backbone": "ResNet-101",
+      "config": "syncbn",
+      "k": 2,
+      "micro_batch": 2,
+      "all_gather_calls": 222,
+      "all_reduce_calls": 222,
+      "syncbn_bytes": 1743736,
+      "grad_buckets_no_sync": 9,
+      "grad_buckets_eager": 18
+    },
+    {
+      "backbone": "MobileNetV3-L",
+      "config": "syncbn",
+      "k": 2,
+      "micro_batch": 2,
+      "all_gather_calls": 106,
+      "all_reduce_calls": 106,
+      "syncbn_bytes": 448168,
+      "grad_buckets_no_sync": 3,
+      "grad_buckets_eager": 6
+    },
+    {
+      "backbone": "EfficientNet-B0",
+      "config": "syncbn",
+      "k": 2,
+      "micro_batch": 2,
+      "all_gather_calls": 110,
+      "all_reduce_calls": 110,
+      "syncbn_bytes": 689080,
+      "grad_buckets_no_sync": 2,
+      "grad_buckets_eager": 4
+    }
+  ]
+}

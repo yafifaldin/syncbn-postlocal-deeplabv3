@@ -1,0 +1,81 @@
+{
+  "args": {
+    "mode": "speed",
+    "out": "results/pilot/speed.json",
+    "backbone": "ResNet-50",
+    "config": "syncbn",
+    "backbones": [
+      "ResNet-18",
+      "ResNet-50",
+      "ResNet-101",
+      "MobileNetV3-L",
+      "EfficientNet-B0"
+    ],
+    "output_stride": 8,
+    "img": 512,
+    "k": 2,
+    "micro_batch": 2,
+    "repeats": 5,
+    "warmup": 10,
+    "timed": 200,
+    "direct_every": 5
+  },
+  "torch": "2.14.1+cu126",
+  "result": [
+    {
+      "backbone": "ResNet-18",
+      "k": 2,
+      "micro_batch": 2,
+      "world_size": 4,
+      "t_syncbn_s": 0.6279143689898774,
+      "peak_memory_syncbn_gib": 0.93,
+      "t_local_s": 0.5839292350283358,
+      "peak_memory_local_gib": 0.98,
+      "t_eval_forward_s": 0.073240416997578
+    },
+    {
+      "backbone": "ResNet-50",
+      "k": 2,
+      "micro_batch": 2,
+      "world_size": 4,
+      "t_syncbn_s": 1.6074445599806495,
+      "peak_memory_syncbn_gib": 3.08,
+      "t_local_s": 1.480400190979708,
+      "peak_memory_local_gib": 3.23,
+      "t_eval_forward_s": 0.22087731049396098
+    },
+    {
+      "backbone": "ResNet-101",
+      "k": 2,
+      "micro_batch": 2,
+      "world_size": 4,
+      "t_syncbn_s": 2.3959880730253644,
+      "peak_memory_syncbn_gib": 4.96,
+      "t_local_s": 2.1862951689981855,
+      "peak_memory_local_gib": 5.17,
+      "t_eval_forward_s": 0.32790750748245046
+    },
+    {
+      "backbone": "MobileNetV3-L",
+      "k": 2,
+      "micro_batch": 2,
+      "world_size": 4,
+      "t_syncbn_s": 0.6366587855154648,
+      "peak_memory_syncbn_gib": 1.87,
+      "t_local_s": 0.5637619399931282,
+      "peak_memory_local_gib": 1.91,
+      "t_eval_forward_s": 0.0781384514993988
+    },
+    {
+      "backbone": "EfficientNet-B0",
+      "k": 2,
+      "micro_batch": 2,
+      "world_size": 4,
+      "t_syncbn_s": 0.6517682590056211,
+      "peak_memory_syncbn_gib": 2.89,
+      "t_local_s": 0.5964799554785714,
+      "peak_memory_local_gib": 2.92,
+      "t_eval_forward_s": 0.08229432854568586
+    }
+  ]
+}

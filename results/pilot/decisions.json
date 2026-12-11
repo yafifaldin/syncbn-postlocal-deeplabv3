@@ -1,0 +1,18 @@
+{
+  "output_stride": 8,
+  "infeasible_on_8gb": [
+    {
+      "backbone": "ResNet-101",
+      "output_stride": 8,
+      "micro_batch": 4
+    }
+  ],
+  "cv_direct_collective_time": 0.0065,
+  "cv_paired_delta_comm": 0.0221,
+  "exposure_ratio": 0.898,
+  "wait_share_rank0": 0.214,
+  "h2b_threshold_pct": 15.0,
+  "projected_server_hours": 32.9,
+  "projected_cost_usd": 7.91,
+  "within_budget": true
+}

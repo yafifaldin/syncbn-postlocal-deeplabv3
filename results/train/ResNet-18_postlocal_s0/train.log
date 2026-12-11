@@ -1,0 +1,17 @@
+
+=== 2026-12-03 03:50:51 torchrun --standalone --nproc_per_node=4 train_ddp.py --voc_root data/VOCdevkit/VOC2012 --backbone ResNet-18 --strategy postlocal --seed 0 --out_dir results/train/ResNet-18_postlocal_s0 --updates 2000 --per_gpu_batch 4 --micro_batch 2 --ddp_fraction 0.1 --eval_every 250 --eval_subset 500 --output_stride 8 --crop 512 --workers 2 --weights imagenet
+W1203 03:50:53.097000 11883 site-packages/torch/distributed/run.py:982] 
+W1203 03:50:53.097000 11883 site-packages/torch/distributed/run.py:982] *****************************************
+W1203 03:50:53.097000 11883 site-packages/torch/distributed/run.py:982] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1203 03:50:53.097000 11883 site-packages/torch/distributed/run.py:982] *****************************************
+update 250: loss 0.7776, subset mIoU 0.2422, train time 147 s
+/venv/main/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+update 500: loss 0.6168, subset mIoU 0.3777, train time 299 s
+update 750: loss 0.8280, subset mIoU 0.3692, train time 450 s
+update 1000: loss 0.6739, subset mIoU 0.4292, train time 602 s
+update 1250: loss 0.5458, subset mIoU 0.4290, train time 753 s
+update 1500: loss 0.5397, subset mIoU 0.4409, train time 904 s
+update 1750: loss 0.3455, subset mIoU 0.4756, train time 1056 s
+update 2000: loss 0.5978, subset mIoU 0.4723, train time 1207 s
+final mIoU 0.4808

@@ -1,0 +1,6 @@
+backbone,config,k,micro_batch,all_gather_calls,all_reduce_calls,syncbn_bytes,grad_buckets_no_sync,grad_buckets_eager,expected_calls,expected_bytes,ok
+ResNet-18,syncbn,2,2,54,54,211160,3,6,54,211160,True
+ResNet-50,syncbn,2,2,120,120,907744,6,12,120,907744,True
+ResNet-101,syncbn,2,2,222,222,1743736,9,18,222,1743736,True
+MobileNetV3-L,syncbn,2,2,106,106,448168,3,6,106,448168,True
+EfficientNet-B0,syncbn,2,2,110,110,689080,2,4,110,689080,True

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Synchronized Batch Normalization Under Gradient Accumulation: Accuracy and Time Against Post-Local SGD for DeepLabV3 on Consumer GPUs"
+authors:
+  - family-names: Pratama
+    given-names: Difta Raditya
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember"
+  - family-names: Kafi
+    given-names: Muhammad Kafanal
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember"
+  - family-names: Irwansyah
+    given-names: Moch. Dafy
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember"
+  - family-names: Faldin
+    given-names: Yafi Muhamad
+    affiliation: "Department of Statistics, Institut Teknologi Sepuluh Nopember"
+date-released: 2026-12-11
+license: MIT
+type: software
+keywords:
+  - batch normalization
+  - collective communication
+  - data-parallel training
+  - gradient accumulation
+  - local SGD
+  - semantic segmentation

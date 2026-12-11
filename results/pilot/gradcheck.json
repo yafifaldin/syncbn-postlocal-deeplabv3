@@ -1,0 +1,33 @@
+{
+  "args": {
+    "mode": "gradcheck",
+    "out": "results/pilot/gradcheck.json",
+    "backbone": "ResNet-18",
+    "config": "syncbn",
+    "backbones": [
+      "ResNet-18",
+      "ResNet-50",
+      "ResNet-101",
+      "MobileNetV3-L",
+      "EfficientNet-B0"
+    ],
+    "output_stride": 8,
+    "img": 512,
+    "k": 4,
+    "micro_batch": 1,
+    "repeats": 5,
+    "warmup": 20,
+    "timed": 50,
+    "direct_every": 5
+  },
+  "torch": "2.14.1+cu126",
+  "result": {
+    "backbone": "ResNet-18",
+    "k": 4,
+    "world_size": 4,
+    "max_abs_diff": 1.1641532182693481e-09,
+    "max_abs_grad": 0.006985965184867382,
+    "relative_diff": 1.666417148472302e-07,
+    "checksum_spread_across_ranks": 0.0
+  }
+}

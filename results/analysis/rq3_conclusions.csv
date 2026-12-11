@@ -1,0 +1,6 @@
+backbone,sooner,resolved_all_targets,conclusion
+ResNet-18,depends on target,False,unresolved (point estimate: depends on target)
+ResNet-50,SyncBN,True,SyncBN
+ResNet-101,SyncBN,False,unresolved (point estimate: SyncBN)
+MobileNetV3-L,SyncBN,True,SyncBN
+EfficientNet-B0,SyncBN,True,SyncBN
